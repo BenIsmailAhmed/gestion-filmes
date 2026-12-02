@@ -1,0 +1,74 @@
+.details-container {
+  padding: 50px 8%;
+  min-height: 70vh;
+}
+
+.details-card {
+  display: flex;
+  gap: 40px;
+  background: #1e1e2e;
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+.details-card img {
+  width: 300px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.details-info {
+  flex: 1;
+}
+
+.details-info h1 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.details-info p {
+  margin: 15px 0;
+  font-size: 17px;
+}
+
+.details-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.details-buttons a,
+.details-buttons button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 7px;
+  text-decoration: none;
+  cursor: pointer;
+  color: white;
+  font-size: 15px;
+}
+
+.edit-button {
+  background: #2563eb;
+}
+
+.delete-button {
+  background: #dc2626;
+}
+
+.back-button {
+  background: #555;
+}
+
+@media (max-width: 700px) {
+  .details-card {
+    flex-direction: column;
+  }
+
+  .details-card img {
+    width: 100%;
+    max-height: 400px;
+  }
+}

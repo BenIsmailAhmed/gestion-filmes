@@ -104,3 +104,29 @@
     flex-direction: column;
   }
 }
+.add-button {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin: 20px 0;
+}
+
+.add-button:hover {
+  background: #1d4ed8;
+}
+.add-button {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin: 20px 0;
+}
+
+.add-button:hover {
+  background: #1d4ed8;
+}

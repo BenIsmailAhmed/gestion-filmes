@@ -1,0 +1,100 @@
+.movie-form {
+  width: 100%;
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #1e1e2e;
+  color: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.movie-form h2 {
+  text-align: center;
+  font-size: 25px;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.movie-form label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #d1d5db;
+}
+
+.movie-form input,
+.movie-form select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #44445a;
+  border-radius: 8px;
+  background: #2b2b3d;
+  color: white;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+.movie-form input:focus,
+.movie-form select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 5px rgba(59, 130, 246, 0.4);
+}
+
+.movie-form input::placeholder {
+  color: #9ca3af;
+}
+
+.movie-form button {
+  margin-top: 15px;
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.movie-form button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.error-message {
+  background: #7f1d1d;
+  color: #fecaca;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.form-container {
+  min-height: 70vh;
+  padding: 40px 20px;
+  background: #111827;
+}
+
+.form-container h1 {
+  text-align: center;
+  color: white;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+  .movie-form {
+    padding: 20px;
+  }
+
+  .form-container h1 {
+    font-size: 24px;
+  }
+}

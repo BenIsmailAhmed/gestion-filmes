@@ -33,7 +33,9 @@ function Movies() {
       <p className="movies-description">
         Découvrez notre collection de films.
       </p>
-
+<Link to="/films/ajouter" className="add-button">
+  + Ajouter un film
+</Link>
       <div className="filters">
         <input
           type="text"
@@ -88,6 +90,7 @@ function Movies() {
       )}
     </main>
   )
+  
 }
 
 export default Movies
