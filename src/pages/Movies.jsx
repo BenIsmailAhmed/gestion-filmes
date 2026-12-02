@@ -6,7 +6,10 @@ import './Movies.css'
 
 function Movies() {
 
-  const { films } = useContext(FilmContext)
+  
+  const { films, loading, error } = useContext(FilmContext)
+
+
 
   const [recherche, setRecherche] = useState('')
   const [genreSelectionne, setGenreSelectionne] = useState('Tous')
@@ -26,6 +29,13 @@ function Movies() {
 
     return correspondTitre && correspondGenre
   })
+  if (loading) {
+  return <p>Chargement des films...</p>
+}
+
+if (error) {
+  return <p>Erreur : {error}</p>
+}
 
   return (
     <main className="movies-container">
