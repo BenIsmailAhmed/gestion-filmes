@@ -1,7 +1,7 @@
 import { createContext, useState, useEffect } from 'react'
 
 export const FilmContext = createContext()
-const API_URL = 'http://localhost:3000/movies'  // remplace par la bonne route
+const API_URL = 'http://localhost:3000/films'  // remplace par la bonne route
 
 
 export function FilmProvider({ children }) {

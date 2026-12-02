@@ -1,0 +1,21 @@
+.footer {
+  background-color: #080e1c;
+  color: #94a3b8;
+  border-top: 1px solid #273449;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.footer p:first-child {
+  color: #cbd5e1;
+}
+
+.footer p:last-child {
+  color: #f59e0b;
+  font-style: italic;
+}
